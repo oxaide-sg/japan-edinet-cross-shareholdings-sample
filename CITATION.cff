@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you reference these Japan FSA EDINET cross-shareholding sample schemas, please cite Hillmere Private Limited and Japan FSA EDINET (PDL 1.0)."
+title: "Hillmere Japan FSA EDINET Cross-Shareholdings & 13D Unwind Data - Public Samples"
+type: dataset
+authors:
+  - name: "Hillmere Private Limited"
+    city: "Singapore"
+    country: "SG"
+    website: "https://hillmerehouse.com/"
+url: "https://hillmerehouse.com/data/jp-cross-shareholdings/"
+repository-code: "https://github.com/oxaide-sg/japan-edinet-cross-shareholdings-sample"
+date-released: "2026-12-29"
+keywords:
+  - "Japan EDINET"
+  - "cross-shareholdings"
+  - "policy shareholdings"
+  - "TSE governance reform"
+  - "Yuho XBRL"
+  - "activist investing"
